@@ -234,7 +234,7 @@ Former doctoral and thesis students mentored within the group's research activit
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">SF</div>
+    <img class="alumni-avatar" src="https://i1.rgstatic.net/ii/profile.image/934226203512842-1599748292507_Q128/Simone-Ficini.jpg" alt="Simone Ficini" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;SF&lt;/div&gt;'">
     <div class="alumni-info">
       <h4>Simone Ficini <a href="https://it.linkedin.com/in/simone-ficini-89864518a" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Simone Ficini"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2020–2023 · Roma Tre University</p>
@@ -276,7 +276,7 @@ Former doctoral and thesis students mentored within the group's research activit
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">PD</div>
+    <img class="alumni-avatar" src="https://sites.google.com/sitesv-images-rt/APXyLQeNUlV5v0hebbqmBinMAkY4jjIeZdwX4AurGDiIDBU143QT1IPcB0CvATEmY-VPN37m5TdTEoBLnJ-YVp4A-ON3Ca6V70BHeKQsCuTysY_T77MczRCJXVzFsuae9xY9hyGLS_tGnmiUWyvbJaTdyKev_5jeGEFSB-1nB0jvW82Lc9UISmCNJt4VqEliUVkScXQJ_k13m7Bzszl2GJSG7M-ydpoYKSH3w1i1C-r8gvM=w1280" alt="Paolo Dragone" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;PD&lt;/div&gt;'">
     <div class="alumni-info">
       <h4>Paolo Dragone <a href="https://it.linkedin.com/in/paolo-dragone-987263218" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Paolo Dragone"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
