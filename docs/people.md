@@ -154,10 +154,22 @@
     </div>
   </div>
 
+</div>
+
+---
+
+## Students
+
+### PhD Fellows
+
+Doctoral fellowship funded by CNR-INM; doctoral degree programme at the University of Naples Federico II.
+
+<div class="people-grid">
+
   <div class="person-card">
     <img src="../assets/people/sofia-sammarco.jpg" alt="Sofia Sammarco" class="person-photo">
     <h3>Sofia Sammarco</h3>
-    <p class="person-role">Research Fellow</p>
+    <p class="person-role">PhD Fellow<br>University of Naples Federico II</p>
     <div class="person-links">
       <!-- Add links when available -->
       <a class="icon-badge linkedin" href="https://www.linkedin.com/in/sofia-sammarco-3b690b2a8/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
@@ -170,12 +182,6 @@
   </div>
 
 </div>
-
----
-
-## Students
-
-<!-- Add PhD Fellows / MSc / BSc students -->
 
 ---
 
@@ -214,9 +220,142 @@ Former members of the MAO Research Group who maintain active scientific collabor
 
 ## Alumni
 
-- Name Surname — PhD Fellow, now [position]
-- Name Surname — MSc Student, now [position]
-- Name Surname — BSc Student, now [position]
+Former doctoral and thesis students mentored within the group's research activities. Professional positions are the latest reported in the [mentoring records](https://aserani.github.io/html/students.html).
+
+### PhD Alumni
+
+<div class="alumni-grid">
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">IV</div>
+    <div class="alumni-info">
+      <h4>Isabella Vulpio</h4>
+      <p class="alumni-degree">PhD 2022–2025; MSc 2021 · Roma Tre University</p>
+      <p class="alumni-position">Software Engineer, Leonardo</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">SF</div>
+    <div class="alumni-info">
+      <h4>Simone Ficini</h4>
+      <p class="alumni-degree">PhD 2020–2023 · Roma Tre University</p>
+      <p class="alumni-position">Research Engineer Junior, Noesis Solutions</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">DD</div>
+    <div class="alumni-info">
+      <h4>Danny D'Agostino</h4>
+      <p class="alumni-degree">PhD 2018–2021; MSc 2017 · Sapienza University of Rome</p>
+      <p class="alumni-position">Data Scientist, SWAT Mobility</p>
+    </div>
+  </div>
+
+</div>
+
+### MSc Alumni
+
+<div class="alumni-grid">
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">MB</div>
+    <div class="alumni-info">
+      <h4>Matteo Badolato</h4>
+      <p class="alumni-degree">MSc 2024 · Roma Tre University</p>
+      <p class="alumni-position alumni-position-unavailable">Current position not available</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">DS</div>
+    <div class="alumni-info">
+      <h4>Damiano Squillace</h4>
+      <p class="alumni-degree">MSc 2023 · Roma Tre University</p>
+      <p class="alumni-position">PhD Candidate, Roma Tre University</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">PD</div>
+    <div class="alumni-info">
+      <h4>Paolo Dragone</h4>
+      <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
+      <p class="alumni-position">R&amp;D Engineer, Daikin</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">AS</div>
+    <div class="alumni-info">
+      <h4>Alexander Schneider</h4>
+      <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
+      <p class="alumni-position">Senior AI Engineer, Deloitte</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">CM</div>
+    <div class="alumni-info">
+      <h4>Christian Milano</h4>
+      <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
+      <p class="alumni-position">Teaching Assistant and PhD Candidate, The University of Iowa</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">ED</div>
+    <div class="alumni-info">
+      <h4>Elia D'Orazio</h4>
+      <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
+      <p class="alumni-position">Big Data Specialist, Leonardo</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">LA</div>
+    <div class="alumni-info">
+      <h4>Luca Antognoli</h4>
+      <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
+      <p class="alumni-position">Model-based Design Engineer, Leonardo</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">LM</div>
+    <div class="alumni-info">
+      <h4>Luca Montagliani</h4>
+      <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
+      <p class="alumni-position">Mechanical Design Responsible, Marelli</p>
+    </div>
+  </div>
+
+</div>
+
+### BSc Alumni
+
+<div class="alumni-grid">
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">ND</div>
+    <div class="alumni-info">
+      <h4>Nicola D'Ascenzo</h4>
+      <p class="alumni-degree">BSc 2017 · Roma Tre University</p>
+      <p class="alumni-position">Mechanical Designer, IMA AUTOMOTION</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">LL</div>
+    <div class="alumni-info">
+      <h4>Lorenzo Lombardi</h4>
+      <p class="alumni-degree">BSc 2014 · Roma Tre University</p>
+      <p class="alumni-position">Customer Care Analyst, Enel X Way</p>
+    </div>
+  </div>
+
+</div>
 
 ---
 
