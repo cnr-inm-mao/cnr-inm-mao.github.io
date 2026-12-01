@@ -148,7 +148,8 @@
 
 .people-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  /* Keep empty columns so small sections use the same card width. */
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
   gap: 1.5rem;
   margin-top: 1.5rem;
 }
@@ -159,6 +160,7 @@
   border-radius: 16px;
   padding: 1.25rem;
   text-align: center;
+  container-type: inline-size;
   box-shadow: 0 4px 14px rgba(0,0,0,0.05);
 }
 
@@ -173,6 +175,8 @@
 
 .person-role {
   color: #6b7280;
+  line-height: 1.4;
+  min-height: 2.8em;
   margin-top: -0.25rem;
   margin-bottom: 1rem;
 }
@@ -182,7 +186,16 @@
   flex-wrap: wrap;
   gap: 0.5rem;
   justify-content: center;
+  align-content: flex-start;
+  min-height: 36px;
   margin-top: 0.75rem;
+}
+
+/* Reserve a second icon row whenever six badges cannot fit. */
+@container (max-width: calc(216px + 2.5rem)) {
+  .person-links {
+    min-height: calc(72px + 0.5rem);
+  }
 }
 
 .badge {
