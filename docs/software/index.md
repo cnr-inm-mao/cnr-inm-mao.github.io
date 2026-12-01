@@ -21,6 +21,12 @@ Toolkit for parametric model embedding and related methods for design-space dime
 
 👉 [Open PME-toolkit page](pme-toolkit.md)
 
+### HullProd
+
+Open-source Python software for geometry-based producibility screening of ship hull surfaces during early-stage design.
+
+👉 [Open HullProd page](hullprod.md)
+
 ---
 
 ## Software Principles

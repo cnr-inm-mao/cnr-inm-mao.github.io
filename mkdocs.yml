@@ -32,6 +32,7 @@ nav:
   - Software:
     - Overview: software/index.md
     - PME-toolkit: software/pme-toolkit.md
+    - HullProd: software/hullprod.md
   - Publications:
       - Overview: publications/index.md
       - Journal Articles: publications/journal.md
