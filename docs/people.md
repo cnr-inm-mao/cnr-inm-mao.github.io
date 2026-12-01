@@ -162,8 +162,6 @@
 
 ### PhD Fellows
 
-Doctoral fellowship funded by CNR-INM; doctoral degree programme at the University of Naples Federico II.
-
 <div class="people-grid">
 
   <div class="person-card">
@@ -220,7 +218,7 @@ Former members of the MAO Research Group who maintain active scientific collabor
 
 ## Alumni
 
-Former doctoral and thesis students mentored within the group's research activities. Professional positions are the latest reported in the [mentoring records](https://aserani.github.io/html/students.html).
+Former doctoral and thesis students mentored within the group's research activities.
 
 ### PhD Alumni
 
@@ -238,7 +236,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">SF</div>
     <div class="alumni-info">
-      <h4>Simone Ficini</h4>
+      <h4>Simone Ficini <a href="https://it.linkedin.com/in/simone-ficini-89864518a" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Simone Ficini"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2020–2023 · Roma Tre University</p>
       <p class="alumni-position">Research Engineer Junior, Noesis Solutions</p>
     </div>
@@ -247,7 +245,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">DD</div>
     <div class="alumni-info">
-      <h4>Danny D'Agostino</h4>
+      <h4>Danny D'Agostino <a href="https://sg.linkedin.com/in/dannydagostino" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Danny D'Agostino"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2018–2021; MSc 2017 · Sapienza University of Rome</p>
       <p class="alumni-position">Data Scientist, SWAT Mobility</p>
     </div>
@@ -271,7 +269,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">DS</div>
     <div class="alumni-info">
-      <h4>Damiano Squillace</h4>
+      <h4>Damiano Squillace <a href="https://it.linkedin.com/in/damiano-squillace-a3670923b" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Damiano Squillace"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2023 · Roma Tre University</p>
       <p class="alumni-position">PhD Candidate, Roma Tre University</p>
     </div>
@@ -280,7 +278,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">PD</div>
     <div class="alumni-info">
-      <h4>Paolo Dragone</h4>
+      <h4>Paolo Dragone <a href="https://it.linkedin.com/in/paolo-dragone-987263218" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Paolo Dragone"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">R&amp;D Engineer, Daikin</p>
     </div>
@@ -289,16 +287,16 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">AS</div>
     <div class="alumni-info">
-      <h4>Alexander Schneider</h4>
+      <h4>Alexander Schneider <a href="https://it.linkedin.com/in/alexander-schneider-ing" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Alexander Schneider"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">Senior AI Engineer, Deloitte</p>
     </div>
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">CM</div>
+    <img class="alumni-avatar" src="https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/styles/square__768_x_768/public/2022-09/Christian-Milano.jpg?h=4a53d73d&amp;itok=I1h8sV__" alt="Christian Milano" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">
     <div class="alumni-info">
-      <h4>Christian Milano</h4>
+      <h4>Christian Milano <a href="https://www.linkedin.com/in/christian--milano/en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Christian Milano"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">Teaching Assistant and PhD Candidate, The University of Iowa</p>
     </div>
@@ -307,7 +305,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">ED</div>
     <div class="alumni-info">
-      <h4>Elia D'Orazio</h4>
+      <h4>Elia D'Orazio <a href="https://www.linkedin.com/in/elia-d-orazio-62962b181" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Elia D'Orazio"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">Big Data Specialist, Leonardo</p>
     </div>
@@ -316,7 +314,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">LA</div>
     <div class="alumni-info">
-      <h4>Luca Antognoli</h4>
+      <h4>Luca Antognoli <a href="https://it.linkedin.com/in/luca-antognoli-954471185" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Luca Antognoli"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
       <p class="alumni-position">Model-based Design Engineer, Leonardo</p>
     </div>
@@ -340,7 +338,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">ND</div>
     <div class="alumni-info">
-      <h4>Nicola D'Ascenzo</h4>
+      <h4>Nicola D'Ascenzo <a href="https://it.linkedin.com/in/nicola-d-ascenzo" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Nicola D'Ascenzo"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2017 · Roma Tre University</p>
       <p class="alumni-position">Mechanical Designer, IMA AUTOMOTION</p>
     </div>
@@ -349,7 +347,7 @@ Former doctoral and thesis students mentored within the group's research activit
   <div class="alumni-card">
     <div class="alumni-avatar" aria-hidden="true">LL</div>
     <div class="alumni-info">
-      <h4>Lorenzo Lombardi</h4>
+      <h4>Lorenzo Lombardi <a href="https://it.linkedin.com/in/lorenzo-lombardi-engineer" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Lorenzo Lombardi"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2014 · Roma Tre University</p>
       <p class="alumni-position">Customer Care Analyst, Enel X Way</p>
     </div>
