@@ -47,6 +47,7 @@ nav:
           - Bio-inspired AUV: datasets/dr_glider.md
           - RAE2822 Airfoil: datasets/dr_rae2822.md
           - DTMB 5415 Hull: datasets/dr_5415.md
+          - Ship Propeller: datasets/dr_propeller.md
       - Time Series:
           - Overview: datasets/ts.md
           - CK14-e ASV: datasets/ts_ck14.md

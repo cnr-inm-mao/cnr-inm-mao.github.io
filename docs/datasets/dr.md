@@ -22,3 +22,10 @@ DOI: [https://zenodo.org/records/18958555](https://zenodo.org/records/18958555)
 
 👉 [Full dataset page](dr_5415.md)  
 DOI: [https://zenodo.org/records/19222008](https://zenodo.org/records/19222008)
+
+---
+
+## Ship Propeller
+
+👉 [Full dataset page](dr_propeller.md)  
+DOI: [https://doi.org/10.5281/zenodo.20207996](https://doi.org/10.5281/zenodo.20207996)

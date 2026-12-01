@@ -8,7 +8,7 @@ This section collects curated datasets developed within the MAO research group f
 - surrogate-based optimization  
 - time-series modeling and system identification  
 
-All datasets are publicly available on :contentReference[oaicite:1]{index=1} and are part of the MAO research group collection:
+All datasets are publicly available on Zenodo and are part of the MAO research group collection:
 
 👉 https://zenodo.org/communities/cnr-inm-mao/
 
@@ -34,6 +34,7 @@ These datasets share a common structure:
 - Bio-inspired underwater glider  
 - RAE2822 airfoil  
 - DTMB 5415 hull  
+- Ship propeller  
 
 👉 [Explore dimensionality reduction datasets](dr.md)
 
@@ -51,7 +52,9 @@ These datasets are suitable for:
 
 **Available datasets**
 
-- Ship motion time-series dataset  
+- Ship motion time-series dataset (CK14-e ASV)  
+- Additional time-series dataset ([Zenodo record 24159982](https://zenodo.org/records/24159982))  
+- Additional time-series dataset ([Zenodo record 24157020](https://zenodo.org/records/24157020))  
 
 👉 [Explore time-series datasets](ts.md)
 
