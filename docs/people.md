@@ -243,7 +243,7 @@ Former doctoral and thesis students mentored within the group's research activit
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">DD</div>
+    <img class="alumni-avatar" src="https://i1.rgstatic.net/ii/profile.image/759877450354689-1558180310326_Q128/Danny-Dagostino.jpg" alt="Danny D&#39;Agostino" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;DD&lt;/div&gt;'">
     <div class="alumni-info">
       <h4>Danny D'Agostino <a href="https://sg.linkedin.com/in/dannydagostino" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Danny D'Agostino"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2018–2021; MSc 2017 · Sapienza University of Rome</p>
@@ -298,7 +298,7 @@ Former doctoral and thesis students mentored within the group's research activit
     <div class="alumni-info">
       <h4>Christian Milano <a href="https://www.linkedin.com/in/christian--milano/en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Christian Milano"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
-      <p class="alumni-position">Teaching Assistant and PhD Candidate, The University of Iowa</p>
+      <p class="alumni-position">Postdoctoral Research Scholar, IIHR – University of Iowa</p>
     </div>
   </div>
 
