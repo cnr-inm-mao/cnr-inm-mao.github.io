@@ -29,6 +29,8 @@ nav:
     - Overview: projects/index.md
     - National:
       - BIODRONES: projects/biodrones.md
+    - International:
+      - BEAM: projects/beam.md
   - Software:
     - Overview: software/index.md
     - PME-toolkit: software/pme-toolkit.md

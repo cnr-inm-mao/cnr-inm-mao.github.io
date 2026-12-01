@@ -59,7 +59,7 @@ For reproducibility, please also record the version of HullProd used.
 
 ## Funding
 
-Development was supported by the U.S. Office of Naval Research (ONR), under Grant No. N00014-26-1-2164, as part of the BEAM project (*Bayesian Exploration and Optimization for Hull-form Architecture and Producibility Modeling*).
+Development was supported by the U.S. Office of Naval Research (ONR), under Grant No. N00014-26-1-2164, as part of the [BEAM project](../projects/beam.md) (*Bayesian Exploration and Optimization for Hull-form Architecture and Producibility Modeling*).
 
 The views and conclusions expressed in the software and its documentation are those of the authors and do not necessarily reflect the views of the Office of Naval Research.
 

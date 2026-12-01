@@ -11,22 +11,15 @@ When available, project-specific external websites are linked from the correspon
 
 ## Active Projects
 
-<div class="project-grid">
+<div class="projects-grid">
 
-<!-- Example placeholder: duplicate this block for new active projects -->
-
-<!--
-<a class="project-card" href="project-name/">
-  <div class="project-card-logo">
-    <img src="../assets/logos/project-logo.png" alt="Project logo">
-  </div>
-  <div class="project-card-body">
-    <h3>PROJECT NAME</h3>
-    <p class="project-dates">2024–present</p>
-    <p>Short project description.</p>
+<a class="project-item" href="beam/">
+  <div class="project-info">
+    <strong>BEAM</strong><br>
+    <span class="project-dates">2026–present | U.S. Office of Naval Research (ONR)</span><br>
+    <span class="project-desc">Bayesian Exploration and Optimization for Hull-Form Architecture and Producibility Modeling</span>
   </div>
 </a>
--->
 
 </div>
 
