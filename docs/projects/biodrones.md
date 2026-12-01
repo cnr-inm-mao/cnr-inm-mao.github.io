@@ -4,6 +4,19 @@
   <img src="../../assets/logos/projects/logo-biodrones.png" width="260" alt="BIODRONES logo">
 </div>
 
+**Biomimetic and Innovative Optimized hydrodynamic concepts of high-efficiency underwater gliding DRONES for ocean research**
+
+| Project information | |
+| --- | --- |
+| Status | Completed |
+| Period | 1 October 2023 – 28 February 2026 |
+| Funding agency | Italian Ministry of University and Research (MUR) |
+| Funding programme | PRIN 2022 |
+| Project code | 20227JNM52 |
+| CUP | B53D23005560006 |
+| Principal Investigator | Matteo Diez (CNR-INM) |
+| Consortium | CNR-INM; Sapienza University of Rome; Roma Tre University |
+
 ## Overview
 
 **BIODRONES** is a research project focused on **biomimetic and innovative hydrodynamic concepts for high-efficiency underwater gliding drones** for ocean research.

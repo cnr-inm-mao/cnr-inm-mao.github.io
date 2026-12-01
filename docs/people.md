@@ -135,26 +135,6 @@
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/giorgio-palma.png" alt="Giorgio Palma" class="person-photo">
-    <h3>Giorgio Palma</h3>
-    <p class="person-role">Research Scientist</p>
-    <div class="person-links">
-      <a class="icon-badge orcid" href="https://orcid.org/0000-0003-4504-8123" target="_blank" rel="noopener noreferrer" title="ORCID">
-        <img src="../assets/icons/orcid.svg" alt="ORCID">
-      </a>
-      <a class="icon-badge scholar" href="https://scholar.google.com/citations?hl=it&user=lU3X3_MAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar">
-        <img src="../assets/icons/googlescholar.svg" alt="Google Scholar">
-      </a>
-      <a class="icon-badge linkedin" href="https://it.linkedin.com/in/giorgio-palma" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-        <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
-      </a>
-      <a class="icon-badge email" href="mailto:giorgio.palma@cnr.it" title="Email">
-        <img src="../assets/icons/mail.svg" alt="Email">
-      </a>
-    </div>
-  </div>
-
-  <div class="person-card">
     <img src="../assets/people/avinita-gautam.jpg" alt="Avinita Gautam" class="person-photo">
     <h3>Avinita Gautam</h3>
     <p class="person-role">Postdoctoral Research Fellow</p>
@@ -196,6 +176,39 @@
 ## Students
 
 <!-- Add PhD Fellows / MSc / BSc students -->
+
+---
+
+## External Collaborators
+
+Former members of the MAO Research Group who maintain active scientific collaborations with the group.
+
+<div class="people-grid">
+
+  <div class="person-card">
+    <img src="../assets/people/giorgio-palma.png" alt="Giorgio Palma" class="person-photo">
+    <h3>Giorgio Palma</h3>
+    <p class="person-role">Associate Professor<br>University of Cagliari</p>
+    <div class="person-links">
+      <a class="icon-badge institution" href="https://web.unica.it/unica/page/en/giorgio_palma" target="_blank" rel="noopener noreferrer" title="Institutional profile">
+        <img src="../assets/icons/institution.svg" alt="Institutional">
+      </a>
+      <a class="icon-badge orcid" href="https://orcid.org/0000-0003-4504-8123" target="_blank" rel="noopener noreferrer" title="ORCID">
+        <img src="../assets/icons/orcid.svg" alt="ORCID">
+      </a>
+      <a class="icon-badge scholar" href="https://scholar.google.com/citations?hl=it&user=lU3X3_MAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar">
+        <img src="../assets/icons/googlescholar.svg" alt="Google Scholar">
+      </a>
+      <a class="icon-badge linkedin" href="https://it.linkedin.com/in/giorgio-palma" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
+      </a>
+      <a class="icon-badge email" href="mailto:giorgio.palma@unica.it" title="Email">
+        <img src="../assets/icons/mail.svg" alt="Email">
+      </a>
+    </div>
+  </div>
+
+</div>
 
 ---
 

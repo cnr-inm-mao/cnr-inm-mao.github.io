@@ -35,7 +35,7 @@ When available, project-specific external websites are linked from the correspon
   </div>
   <div class="project-info">
     <strong>BIODRONES</strong><br>
-    <span class="project-dates">2023–2025</span><br>
+    <span class="project-dates">2023–2026 | PRIN 2022</span><br>
     <span class="project-desc">Biomimetic and Innovative Optimized hydrodynamic concepts of high-efficiency underwater gliding DRONES for ocean research</span>
   </div>
 </a>
