@@ -1,0 +1,34 @@
+/* Compact chronological news; separate stylesheet to avoid stale cached date styles. */
+.md-typeset ul.news-list {
+  list-style: disc outside;
+  margin: 0.5rem 0 1rem 1.15rem;
+  padding: 0;
+}
+.md-typeset .news-list li {
+  margin: 0.2rem 0;
+  padding: 0;
+  line-height: 1.55;
+}
+.md-typeset .news-entry {
+  display: inline-grid;
+  grid-template-columns: 7.6em 0.85em minmax(0, 1fr);
+  column-gap: 0.25em;
+  width: 100%;
+  vertical-align: top;
+  align-items: baseline;
+}
+.md-typeset .news-date,
+.md-typeset .news-date time {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: 1em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.md-typeset .news-separator {
+  text-align: center;
+}
+.md-typeset .news-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
