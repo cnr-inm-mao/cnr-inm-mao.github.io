@@ -394,6 +394,17 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
 
 ---
 
-## Former Senior Staff
+## Former Senior Members
 
-- **Emilio F. Campana** — Former Research Director, pioneer of the research line; currently Director of Department, CNR-DIITET
+<div class="alumni-grid">
+
+  <div class="alumni-card">
+    <img class="alumni-avatar" src="../assets/people/emilio-campana.jpg" alt="Emilio F. Campana" width="56" height="56" loading="lazy">
+    <div class="alumni-info">
+      <h4>Emilio F. Campana <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Emilio+Campana&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Find author on Google Scholar" aria-label="Search Google Scholar for Emilio F. Campana"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <p class="alumni-degree">Pioneer of the research group's scientific activities</p>
+      <p class="alumni-position">Research Director, CNR-INM</p>
+    </div>
+  </div>
+
+</div>
