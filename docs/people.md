@@ -158,14 +158,17 @@
 
 ---
 
-## Visiting Researchers
+## Visiting Students
 
 <div class="people-grid">
 
   <div class="person-card">
     <div class="person-photo person-initials" aria-hidden="true">JL</div>
     <h3>Joohyun Lee</h3>
-    <p class="person-role">Visiting Researcher<br>September 2026–present</p>
+    <p class="person-role">Visiting MSc Student<br>Seoul National University, Republic of Korea</p>
+    <p class="person-visit">Sep 2026 – Feb 2027</p>
+    <p class="person-visit">Host supervisor: Matteo Diez</p>
+    <p class="person-visit">MSc thesis: producibility assessment in early-stage ship design</p>
     <div class="person-links">
       <a class="icon-badge linkedin" href="https://www.linkedin.com/in/joohyun-lee-573519325/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
         <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
