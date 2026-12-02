@@ -1,5 +1,5 @@
 # News
 
-News, events, awards, projects, software releases, and selected research outputs from the MAO Research Group.
+News from the MAO Research Group: projects, software releases, open datasets, events, awards, and people.
 
 <!-- MAO_NEWS_ARCHIVE -->
