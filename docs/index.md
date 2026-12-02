@@ -99,17 +99,4 @@ Available via our Zenodo collection.
 
 </div>
 
-## Highlights
-
-!!! note
-    This website is documentation-oriented by design: lightweight, maintainable, and directly connected to the group’s research outputs, software, and datasets.
-
-## News
-
-You can use this section for brief updates such as:
-
-- new papers
-- released software
-- open positions
-- conference sessions
-- funded projects
+<!-- MAO_NEWS_HOME -->

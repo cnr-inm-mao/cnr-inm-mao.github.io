@@ -23,6 +23,7 @@ theme:
 
 nav:
   - Home: index.md
+  - News: news/index.md
   - People: people.md
   - Research: research.md
   - Projects:
@@ -61,6 +62,9 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+
+hooks:
+  - scripts/generate_news.py
 
 extra_css:
   - assets/css/extra.css
