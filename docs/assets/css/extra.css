@@ -164,11 +164,19 @@
   box-shadow: 0 4px 14px rgba(0,0,0,0.05);
 }
 
-.person-photo {
-  width: 140px;
-  height: 140px;
+.md-typeset .person-photo {
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 140px;
+  max-width: 140px;
+  min-height: 140px;
+  max-height: 140px;
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
   object-fit: cover;
+  object-position: center;
   border-radius: 50%;
+  overflow: hidden;
   margin: 0 auto 1rem auto;
   display: block;
 }
@@ -520,17 +528,28 @@
   background: white;
 }
 
-.alumni-avatar {
+.md-typeset .alumni-avatar {
   flex: 0 0 56px;
-  width: 56px;
-  height: 56px;
+  width: 56px !important;
+  height: 56px !important;
+  min-width: 56px;
+  max-width: 56px;
+  min-height: 56px;
+  max-height: 56px;
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
   border-radius: 50%;
+  overflow: hidden;
   display: grid;
   place-items: center;
   background: var(--mao-accent-soft);
   color: var(--mao-primary);
   font-weight: 700;
   object-fit: cover;
+  object-position: center;
+}
+.md-typeset img.alumni-avatar {
+  display: block;
 }
 
 .alumni-info {
@@ -576,7 +595,7 @@
 }
 
 /* Initials placeholder for current members without an approved portrait. */
-.person-photo.person-initials {
+.md-typeset .person-photo.person-initials {
   display: grid;
   place-items: center;
   background: var(--mao-accent-soft);
