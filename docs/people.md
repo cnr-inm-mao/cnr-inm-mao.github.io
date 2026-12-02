@@ -1,11 +1,11 @@
 # People
 
-## Core Staff
-
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/matteo-diez.png" alt="Matteo Diez" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/matteo-diez.png" alt="Matteo Diez" class="portrait-image">
+    </div>
     <h3>Matteo Diez</h3>
     <p class="person-role">Research Director</p>
     <div class="person-links">
@@ -31,7 +31,9 @@
   </div>
 
   <div class="person-card">
-    <img src="../assets/people/andrea-serani.png" alt="Andrea Serani" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/andrea-serani.png" alt="Andrea Serani" class="portrait-image">
+    </div>
     <h3>Andrea Serani</h3>
     <p class="person-role">Research Scientist</p>
     <div class="person-links">
@@ -57,7 +59,9 @@
   </div>
 
   <div class="person-card">
-    <img src="../assets/people/riccardo-pellegrini.png" alt="Riccardo Pellegrini" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/riccardo-pellegrini.png" alt="Riccardo Pellegrini" class="portrait-image">
+    </div>
     <h3>Riccardo Pellegrini</h3>
     <p class="person-role">Research Scientist</p>
     <div class="person-links">
@@ -83,7 +87,9 @@
   </div>
 
   <div class="person-card">
-    <img src="../assets/people/riccardo-broglia.jpg" alt="Riccardo Broglia" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/riccardo-broglia.jpg" alt="Riccardo Broglia" class="portrait-image">
+    </div>
     <h3>Riccardo Broglia</h3>
     <p class="person-role">Research Director</p>
     <div class="person-links">
@@ -104,7 +110,9 @@
   </div>
 
   <div class="person-card">
-    <img src="../assets/people/cecilia-leotardi.jpg" alt="Cecilia Leotardi" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/cecilia-leotardi.jpg" alt="Cecilia Leotardi" class="portrait-image">
+    </div>
     <h3>Cecilia Leotardi</h3>
     <p class="person-role">Senior Research Engineer</p>
     <div class="person-links">
@@ -126,16 +134,12 @@
     </div>
   </div>
 
-</div>
 
----
-
-## Current Researchers
-
-<div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/avinita-gautam.jpg" alt="Avinita Gautam" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/avinita-gautam.jpg" alt="Avinita Gautam" class="portrait-image">
+    </div>
     <h3>Avinita Gautam</h3>
     <p class="person-role">Postdoctoral Research Fellow</p>
     <div class="person-links">
@@ -165,7 +169,9 @@
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/sofia-sammarco.jpg" alt="Sofia Sammarco" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/sofia-sammarco.jpg" alt="Sofia Sammarco" class="portrait-image">
+    </div>
     <h3>Sofia Sammarco</h3>
     <p class="person-role">PhD Fellow<br>University of Naples Federico II</p>
     <div class="person-links">
@@ -188,7 +194,9 @@
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/joohyun-lee.jpg" alt="Joohyun Lee" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/joohyun-lee.jpg" alt="Joohyun Lee" class="portrait-image">
+    </div>
     <h3>Joohyun Lee</h3>
     <p class="person-role">Visiting MSc Student<br>Seoul National University, Republic of Korea<br>Sep 2026 – Feb 2027</p>
     <div class="person-links">
@@ -209,7 +217,9 @@ Former members of the MAO Research Group who maintain active scientific collabor
 <div class="people-grid">
 
   <div class="person-card">
-    <img src="../assets/people/giorgio-palma.png" alt="Giorgio Palma" class="person-photo">
+    <div class="person-photo portrait-frame">
+      <img src="../assets/people/giorgio-palma.png" alt="Giorgio Palma" class="portrait-image">
+    </div>
     <h3>Giorgio Palma</h3>
     <p class="person-role">Associate Professor<br>University of Cagliari</p>
     <div class="person-links">
@@ -244,7 +254,9 @@ Former students and visiting members hosted or mentored within the group's resea
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/isabella-vulpio.jpg" alt="Isabella Vulpio" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/isabella-vulpio.jpg" alt="Isabella Vulpio" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Isabella Vulpio</h4>
       <p class="alumni-degree">PhD 2022–2025; MSc 2021 · Roma Tre University</p>
@@ -253,7 +265,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/simone-ficini.jpg" alt="Simone Ficini" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/simone-ficini.jpg" alt="Simone Ficini" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Simone Ficini <a href="https://it.linkedin.com/in/simone-ficini-89864518a" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Simone Ficini"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2020–2023 · Roma Tre University</p>
@@ -262,7 +276,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/danny-dagostino.jpg" alt="Danny D&#39;Agostino" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/danny-dagostino.jpg" alt="Danny D&#39;Agostino" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Danny D'Agostino <a href="https://sg.linkedin.com/in/dannydagostino" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Danny D'Agostino"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?user=twXKPkMAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Danny D&#39;Agostino"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2018–2021; MSc 2017 · Sapienza University of Rome</p>
@@ -286,7 +302,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/damiano-squillace.jpg" alt="Damiano Squillace" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/damiano-squillace.jpg" alt="Damiano Squillace" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Damiano Squillace <a href="https://it.linkedin.com/in/damiano-squillace-a3670923b" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Damiano Squillace"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2023 · Roma Tre University</p>
@@ -295,7 +313,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/paolo-dragone.jpg" alt="Paolo Dragone" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/paolo-dragone.jpg" alt="Paolo Dragone" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Paolo Dragone <a href="https://it.linkedin.com/in/paolo-dragone-987263218" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Paolo Dragone"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
@@ -304,7 +324,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/alexander-schneider.jpg" alt="Alexander Schneider" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/alexander-schneider.jpg" alt="Alexander Schneider" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Alexander Schneider <a href="https://it.linkedin.com/in/alexander-schneider-ing" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Alexander Schneider"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
@@ -313,7 +335,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/styles/square__768_x_768/public/2022-09/Christian-Milano.jpg?h=4a53d73d&amp;itok=I1h8sV__" alt="Christian Milano" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/styles/square__768_x_768/public/2022-09/Christian-Milano.jpg?h=4a53d73d&amp;itok=I1h8sV__" alt="Christian Milano" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">
+    </div>
     <div class="alumni-info">
       <h4>Christian Milano <a href="https://www.linkedin.com/in/christian--milano/en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Christian Milano"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?hl=en&amp;user=TFFgdcAAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Christian Milano"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
@@ -331,7 +355,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/luca-antognoli.jpg" alt="Luca Antognoli" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/luca-antognoli.jpg" alt="Luca Antognoli" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Luca Antognoli <a href="https://it.linkedin.com/in/luca-antognoli-954471185" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Luca Antognoli"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
@@ -340,7 +366,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/luca-montagliani.jpg" alt="Luca Montagliani" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/luca-montagliani.jpg" alt="Luca Montagliani" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Luca Montagliani</h4>
       <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
@@ -355,7 +383,9 @@ Former students and visiting members hosted or mentored within the group's resea
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/nicola-dascenzo.png" alt="Nicola D&#39;Ascenzo" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/nicola-dascenzo.png" alt="Nicola D&#39;Ascenzo" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Nicola D'Ascenzo <a href="https://it.linkedin.com/in/nicola-d-ascenzo" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Nicola D'Ascenzo"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2017 · Roma Tre University</p>
@@ -364,7 +394,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/lorenzo-lombardi.png" alt="Lorenzo Lombardi" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/lorenzo-lombardi.png" alt="Lorenzo Lombardi" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Lorenzo Lombardi <a href="https://it.linkedin.com/in/lorenzo-lombardi-engineer" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Lorenzo Lombardi"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2014 · Roma Tre University</p>
@@ -381,7 +413,9 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/shahroz-khan.jpg" alt="Shahroz Khan" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/shahroz-khan.jpg" alt="Shahroz Khan" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Shahroz Khan <a href="https://uk.linkedin.com/in/shahrozkhan2020" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Shahroz Khan"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?hl=en&amp;user=HRC0hPIAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Shahroz Khan"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">Visiting PhD Student · University of Strathclyde, UK</p>
@@ -399,7 +433,9 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="../assets/people/emilio-campana.jpg" alt="Emilio F. Campana" width="56" height="56" loading="lazy">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/emilio-campana.jpg" alt="Emilio F. Campana" width="56" height="56" loading="lazy">
+    </div>
     <div class="alumni-info">
       <h4>Emilio F. Campana <a href="https://scholar.google.it/citations?user=vNh9ZCQAAAAJ&amp;hl=it" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Emilio F. Campana"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">Pioneer of the research group's scientific activities</p>

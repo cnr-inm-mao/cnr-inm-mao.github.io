@@ -1,0 +1,43 @@
+/* Portrait frames: the circle is independent of the source image aspect ratio. */
+.md-typeset .portrait-frame {
+  position: relative;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  clip-path: circle(50% at 50% 50%);
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
+}
+.md-typeset .portrait-frame.person-photo {
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 140px;
+  min-height: 140px;
+  max-width: 140px;
+  max-height: 140px;
+}
+.md-typeset .portrait-frame.alumni-avatar {
+  flex: 0 0 56px;
+  width: 56px !important;
+  height: 56px !important;
+  min-width: 56px;
+  min-height: 56px;
+  max-width: 56px;
+  max-height: 56px;
+}
+.md-typeset .portrait-frame > img.portrait-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center;
+}
