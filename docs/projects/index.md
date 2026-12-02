@@ -31,7 +31,7 @@ When available, project-specific external websites are linked from the correspon
 
 <a class="project-item" href="biodrones/">
   <div class="project-logo">
-    <img src="../assets/logos/projects/logo-biodrones.png" alt="BIODRONES logo">
+    <img class="resource-logo" src="../assets/logos/projects/logo-biodrones.png" alt="BIODRONES logo">
   </div>
   <div class="project-info">
     <strong>BIODRONES</strong><br>

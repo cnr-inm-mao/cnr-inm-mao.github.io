@@ -49,8 +49,7 @@ def release_entries(source, refresh=False):
          "title": f'{source["name"]} {r["tag"]} released',
          "summary": r.get("summary", source["summary"]),
          "url": f'https://github.com/{source["repo"]}/releases/tag/{r["tag"]}',
-         "link_label": "Release notes", "image": source["image"],
-         "image_alt": f'{source["name"]} logo', "logo": True}
+         "link_label": "Release notes"}
         for r in versions.values()
     ]
 
@@ -70,7 +69,7 @@ def as_date(value):
 
 def display_date(value):
     d = as_date(value)
-    return f"{d.day} {d.strftime('%B %Y')}"
+    return f"{d.day} {d.strftime('%b %Y')}"
 
 
 def href(value, prefix):
@@ -82,29 +81,30 @@ def upcoming(item):
     return "event_end" in item and as_date(item["event_end"]) >= TODAY
 
 
-def card(item, prefix):
+def news_item(item, prefix):
+    """Render one compact, linked bullet without images or forced line breaks."""
     text = lambda value: escape(str(value), quote=True)
-    label = f'{display_date(item["date"])} · {text(item["category"])}'
-    parts = ['<article class="news-item">']
-    if item.get("image"):
-        kind = " news-logo" if item.get("logo") else ""
-        parts.append(f'<img class="news-image{kind}" src="{href(item["image"], prefix)}" '
-                     f'alt="{text(item.get("image_alt", ""))}" loading="lazy">')
-    parts.extend(['<div class="news-body">', f'<p class="news-meta">{label}</p>',
-                  f'<h3>{text(item["title"])}</h3>', f'<p>{text(item["summary"])}</p>'])
+    label = text(item.get("link_label", "Read more"))
+    title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
+    parts = [f'<strong class="news-date">{display_date(item["date"])}</strong> — {title}']
+    if item.get("event_start") and item.get("event_end"):
+        start, end = as_date(item["event_start"]), as_date(item["event_end"])
+        if start.year == end.year and start.month == end.month:
+            period = f"{start.day}–{end.day} {end.strftime('%b %Y')}"
+        else:
+            period = f"{display_date(start)}–{display_date(end)}"
+        parts.append(period)
     if item.get("deadline"):
         deadline = as_date(item["deadline"])
-        status = "Abstract submission deadline" if deadline >= TODAY else "Abstract submission closed"
-        parts.append(f'<p class="news-deadline">{status}: {display_date(deadline)}</p>')
-    links = [f'<a href="{href(item["url"], prefix)}">{text(item.get("link_label", "Read more"))}</a>']
+        status = "Abstract deadline" if deadline >= TODAY else "Abstract submission closed"
+        parts.append(f"{status}: {display_date(deadline)}")
     if item.get("extra_url"):
-        links.append(f'<a href="{href(item["extra_url"], prefix)}">{text(item["extra_label"])}</a>')
-    parts.extend(['<p class="news-links">' + " · ".join(links) + "</p>", "</div>", "</article>"])
-    return "\n".join(parts)
+        parts.append(f'<a href="{href(item["extra_url"], prefix)}">{text(item["extra_label"])}</a>')
+    return '<li>' + ' · '.join(parts) + '</li>'
 
 
 def render_list(items, prefix):
-    return '<div class="news-list">\n' + "\n".join(card(n, prefix) for n in items) + "\n</div>"
+    return '<ul class="news-list">\n' + "\n".join(news_item(n, prefix) for n in items) + "\n</ul>"
 
 
 def render_home(items):

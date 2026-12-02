@@ -2,7 +2,7 @@
 
 <div style="text-align:left; margin-bottom:1rem;">
   <a href="https://github.com/cnr-inm-mao/hullprod">
-    <img src="https://raw.githubusercontent.com/cnr-inm-mao/hullprod/main/assets/logos/hullprod-logo-horizontal.png" alt="HullProd logo" width="240" style="max-width:100%; height:auto;">
+    <img class="resource-logo" src="https://raw.githubusercontent.com/cnr-inm-mao/hullprod/main/assets/logos/hullprod-logo-horizontal.png" alt="HullProd logo">
   </a>
 </div>
 

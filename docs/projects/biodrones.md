@@ -1,7 +1,7 @@
 # BIODRONES
 
 <div style="text-align:left; margin-bottom:1.5rem;">
-  <img src="../../assets/logos/projects/logo-biodrones.png" width="260" alt="BIODRONES logo">
+  <img class="resource-logo" src="../../assets/logos/projects/logo-biodrones.png" alt="BIODRONES logo">
 </div>
 
 **Biomimetic and Innovative Optimized hydrodynamic concepts of high-efficiency underwater gliding DRONES for ocean research**

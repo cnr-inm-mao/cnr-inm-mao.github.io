@@ -2,7 +2,7 @@
 
 <div style="text-align:left; margin-bottom:1rem;">
   <a href="https://github.com/cnr-inm-mao/pme-toolkit">
-    <img src="../../assets/logos/logo-pmetk.png" width="240">
+    <img class="resource-logo" src="../../assets/logos/logo-pmetk.png" alt="PME-toolkit logo">
   </a>
 </div>
 
