@@ -158,6 +158,25 @@
 
 ---
 
+## Visiting Researchers
+
+<div class="people-grid">
+
+  <div class="person-card">
+    <div class="person-photo person-initials" aria-hidden="true">JL</div>
+    <h3>Joohyun Lee</h3>
+    <p class="person-role">Visiting Researcher<br>September 2026–present</p>
+    <div class="person-links">
+      <a class="icon-badge linkedin" href="https://www.linkedin.com/in/joohyun-lee-573519325/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
+      </a>
+    </div>
+  </div>
+
+</div>
+
+---
+
 ## Students
 
 ### PhD Fellows

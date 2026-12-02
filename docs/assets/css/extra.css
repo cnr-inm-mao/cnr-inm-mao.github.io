@@ -574,3 +574,13 @@
 .project-logo {
   flex: 0 0 var(--mao-resource-logo-size);
 }
+
+/* Initials placeholder for current members without an approved portrait. */
+.person-photo.person-initials {
+  display: grid;
+  place-items: center;
+  background: var(--mao-accent-soft);
+  color: var(--mao-primary);
+  font-size: 1.8rem;
+  font-weight: 700;
+}

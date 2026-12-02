@@ -1,5 +1,6 @@
 # Editorial news and selected software release history.
-# Dates are ISO YYYY-MM-DD. For upcoming events, add event_start and event_end.
+# Dates are ISO YYYY-MM-DD, or YYYY-MM when only the month is known.
+# For upcoming events, add event_start and event_end.
 # JSON-style quoted strings and lists are valid YAML.
 news:
   - date: "2026-11-30"
@@ -19,6 +20,12 @@ news:
     summary: "Andrea Serani co-organized the session on AI and ML applications to ship and vehicle design at G-NAOE 2026, Houston, USA (20–24 October), addressing data-driven modeling and engineering design workflows."
     url: "https://gnaoe.org/topic.asp"
     link_label: "Conference topics"
+  - date: "2026-09"
+    category: "People"
+    title: "Joohyun Lee joins the MAO Research Group as a visiting researcher"
+    summary: "Joohyun Lee joined the group as a visiting researcher in September 2026."
+    url: "https://www.linkedin.com/in/joohyun-lee-573519325/"
+    link_label: "LinkedIn profile"
   - date: "2026-07-20"
     category: "Events"
     title: "WCCM-ECCOMAS 2026 — Invited minisymposium MS229"

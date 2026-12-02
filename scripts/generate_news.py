@@ -88,7 +88,13 @@ def news_item(item, prefix):
     text = lambda value: escape(str(value), quote=True)
     label = text(item.get("link_label", "Read more"))
     title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
-    date_label = f'<time datetime="{as_date(item["date"]).isoformat()}">{display_date(item["date"])}</time>'
+    news_date = str(item["date"])
+    if re.fullmatch(r"\d{4}-\d{2}", news_date):
+        # Align the month and year without inventing a day.
+        formatted = "&nbsp;" * 3 + display_date(news_date + "-01")[3:]
+        date_label = f'<time datetime="{news_date}" aria-label="{formatted.replace("&nbsp;", "").strip()}">{formatted}</time>'
+    else:
+        date_label = f'<time datetime="{as_date(news_date).isoformat()}">{display_date(news_date)}</time>'
     parts = [title]
     if item.get("event_start") and item.get("event_end"):
         start, end = as_date(item["event_start"]), as_date(item["event_end"])
