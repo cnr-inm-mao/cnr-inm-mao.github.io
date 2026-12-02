@@ -378,6 +378,19 @@ Former students and visiting members hosted or mentored within the group's resea
 
 Former visiting MSc and PhD students, postdoctoral researchers, and research staff.
 
+<div class="alumni-grid">
+
+  <div class="alumni-card">
+    <div class="alumni-avatar" aria-hidden="true">SK</div>
+    <div class="alumni-info">
+      <h4><a href="https://www.researchgate.net/profile/Shahroz-Khan" target="_blank" rel="noopener noreferrer">Shahroz Khan</a></h4>
+      <p class="alumni-degree">Visiting PhD Student · University of Strathclyde, UK</p>
+      <p class="alumni-degree">Jan – Apr 2020</p>
+    </div>
+  </div>
+
+</div>
+
 ---
 
 ## Former Senior Staff
