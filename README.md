@@ -42,7 +42,7 @@ Publication records are maintained in `data/publications.bib`, `data/conference.
 
 ## News and upcoming events
 
-Edit `data/news.yml` to add an editorial news item, including its ISO date, category, title, summary and source URL. Optional image, additional link, event dates and submission deadline are supported. The MkDocs hook `scripts/generate_news.py` renders the five latest entries and upcoming events on Home, and the complete archive on News. The build automatically queries the configured public GitHub repositories for stable major/minor software releases; curated release entries remain available if the API is unreachable. Patch releases can be selected manually. A new site build is required to refresh external releases and expired event notices. Restart the local preview or rebuild after editing the YAML source. No additional dependencies beyond MkDocs are required.
+Edit `data/news.yml` to add an editorial news item, including its ISO date, category, title, summary and source URL. Optional image, additional link, event dates and submission deadline are supported. The MkDocs hook `scripts/generate_news.py` renders the five latest entries and upcoming events on Home, and the complete archive on News. The build automatically queries the configured public GitHub repositories for stable major/minor software releases; curated release entries remain available if the API is unreachable. Patch releases can be selected manually. The daily scheduled build (04:17 UTC), as well as regular pushes, refreshes external releases and expired event notices. Restart the local preview or rebuild after editing the YAML source. No additional dependencies beyond MkDocs are required.
 
 ## License
 
