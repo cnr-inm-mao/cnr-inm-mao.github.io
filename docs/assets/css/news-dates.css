@@ -11,8 +11,8 @@
 }
 .md-typeset .news-entry {
   display: inline-grid;
-  grid-template-columns: 7.6em 0.85em minmax(0, 1fr);
-  column-gap: 0.25em;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  column-gap: 0.3em;
   width: 100%;
   vertical-align: top;
   align-items: baseline;
