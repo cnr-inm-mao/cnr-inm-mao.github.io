@@ -571,9 +571,25 @@
   padding: 0;
   line-height: 1.55;
 }
+.md-typeset .news-entry {
+  display: inline-grid;
+  grid-template-columns: 7em 0.85em minmax(0, 1fr);
+  column-gap: 0.25em;
+  width: 100%;
+  vertical-align: top;
+  align-items: baseline;
+}
 .md-typeset .news-date {
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+.md-typeset .news-separator {
+  text-align: center;
+}
+.md-typeset .news-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* Uniform project and software logos, not applied to the MAO brand or figures. */

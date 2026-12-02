@@ -69,7 +69,9 @@ def as_date(value):
 
 def display_date(value):
     d = as_date(value)
-    return f"{d.day} {d.strftime('%b %Y')}"
+    months = ("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+              "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+    return f"{d.day:02d} {months[d.month - 1]} {d.year:04d}"
 
 
 def href(value, prefix):
@@ -86,11 +88,12 @@ def news_item(item, prefix):
     text = lambda value: escape(str(value), quote=True)
     label = text(item.get("link_label", "Read more"))
     title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
-    parts = [f'<strong class="news-date">{display_date(item["date"])}</strong> — {title}']
+    date_label = f'<time datetime="{as_date(item["date"]).isoformat()}">{display_date(item["date"])}</time>'
+    parts = [title]
     if item.get("event_start") and item.get("event_end"):
         start, end = as_date(item["event_start"]), as_date(item["event_end"])
         if start.year == end.year and start.month == end.month:
-            period = f"{start.day}–{end.day} {end.strftime('%b %Y')}"
+            period = f"{start.day:02d}–{display_date(end)}"
         else:
             period = f"{display_date(start)}–{display_date(end)}"
         parts.append(period)
@@ -100,7 +103,9 @@ def news_item(item, prefix):
         parts.append(f"{status}: {display_date(deadline)}")
     if item.get("extra_url"):
         parts.append(f'<a href="{href(item["extra_url"], prefix)}">{text(item["extra_label"])}</a>')
-    return '<li>' + ' · '.join(parts) + '</li>'
+    return (f'<li><span class="news-entry"><strong class="news-date">{date_label}</strong>'
+            '<span class="news-separator" aria-hidden="true">—</span>'
+            '<span class="news-text">' + ' · '.join(parts) + '</span></span></li>')
 
 
 def render_list(items, prefix):
