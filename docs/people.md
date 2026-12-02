@@ -188,7 +188,7 @@
 <div class="people-grid">
 
   <div class="person-card">
-    <div class="person-photo person-initials" aria-hidden="true">JL</div>
+    <img src="../assets/people/joohyun-lee.jpg" alt="Joohyun Lee" class="person-photo">
     <h3>Joohyun Lee</h3>
     <p class="person-role">Visiting MSc Student<br>Seoul National University, Republic of Korea<br>Sep 2026 – Feb 2027</p>
     <div class="person-links">
@@ -244,7 +244,7 @@ Former students and visiting members hosted or mentored within the group's resea
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">IV</div>
+    <img class="alumni-avatar" src="../assets/people/isabella-vulpio.jpg" alt="Isabella Vulpio" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Isabella Vulpio</h4>
       <p class="alumni-degree">PhD 2022–2025; MSc 2021 · Roma Tre University</p>
@@ -253,7 +253,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="https://i1.rgstatic.net/ii/profile.image/934226203512842-1599748292507_Q128/Simone-Ficini.jpg" alt="Simone Ficini" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;SF&lt;/div&gt;'">
+    <img class="alumni-avatar" src="../assets/people/simone-ficini.jpg" alt="Simone Ficini" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Simone Ficini <a href="https://it.linkedin.com/in/simone-ficini-89864518a" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Simone Ficini"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2020–2023 · Roma Tre University</p>
@@ -262,9 +262,9 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="https://i1.rgstatic.net/ii/profile.image/759877450354689-1558180310326_Q128/Danny-Dagostino.jpg" alt="Danny D&#39;Agostino" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;DD&lt;/div&gt;'">
+    <img class="alumni-avatar" src="../assets/people/danny-dagostino.jpg" alt="Danny D&#39;Agostino" width="56" height="56" loading="lazy">
     <div class="alumni-info">
-      <h4>Danny D'Agostino <a href="https://sg.linkedin.com/in/dannydagostino" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Danny D'Agostino"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <h4>Danny D'Agostino <a href="https://sg.linkedin.com/in/dannydagostino" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Danny D'Agostino"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?user=twXKPkMAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Danny D&#39;Agostino"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2018–2021; MSc 2017 · Sapienza University of Rome</p>
       <p class="alumni-position">Data Scientist, SWAT Mobility</p>
     </div>
@@ -286,7 +286,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">DS</div>
+    <img class="alumni-avatar" src="../assets/people/damiano-squillace.jpg" alt="Damiano Squillace" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Damiano Squillace <a href="https://it.linkedin.com/in/damiano-squillace-a3670923b" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Damiano Squillace"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2023 · Roma Tre University</p>
@@ -295,7 +295,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="https://sites.google.com/sitesv-images-rt/APXyLQeNUlV5v0hebbqmBinMAkY4jjIeZdwX4AurGDiIDBU143QT1IPcB0CvATEmY-VPN37m5TdTEoBLnJ-YVp4A-ON3Ca6V70BHeKQsCuTysY_T77MczRCJXVzFsuae9xY9hyGLS_tGnmiUWyvbJaTdyKev_5jeGEFSB-1nB0jvW82Lc9UISmCNJt4VqEliUVkScXQJ_k13m7Bzszl2GJSG7M-ydpoYKSH3w1i1C-r8gvM=w1280" alt="Paolo Dragone" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;PD&lt;/div&gt;'">
+    <img class="alumni-avatar" src="../assets/people/paolo-dragone.jpg" alt="Paolo Dragone" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Paolo Dragone <a href="https://it.linkedin.com/in/paolo-dragone-987263218" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Paolo Dragone"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
@@ -304,7 +304,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">AS</div>
+    <img class="alumni-avatar" src="../assets/people/alexander-schneider.jpg" alt="Alexander Schneider" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Alexander Schneider <a href="https://it.linkedin.com/in/alexander-schneider-ing" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Alexander Schneider"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
@@ -331,7 +331,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">LA</div>
+    <img class="alumni-avatar" src="../assets/people/luca-antognoli.jpg" alt="Luca Antognoli" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Luca Antognoli <a href="https://it.linkedin.com/in/luca-antognoli-954471185" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Luca Antognoli"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
@@ -340,7 +340,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">LM</div>
+    <img class="alumni-avatar" src="../assets/people/luca-montagliani.jpg" alt="Luca Montagliani" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Luca Montagliani</h4>
       <p class="alumni-degree">MSc 2019 · Roma Tre University</p>
@@ -355,7 +355,7 @@ Former students and visiting members hosted or mentored within the group's resea
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">ND</div>
+    <img class="alumni-avatar" src="../assets/people/nicola-dascenzo.png" alt="Nicola D&#39;Ascenzo" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Nicola D'Ascenzo <a href="https://it.linkedin.com/in/nicola-d-ascenzo" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Nicola D'Ascenzo"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2017 · Roma Tre University</p>
@@ -364,7 +364,7 @@ Former students and visiting members hosted or mentored within the group's resea
   </div>
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">LL</div>
+    <img class="alumni-avatar" src="../assets/people/lorenzo-lombardi.png" alt="Lorenzo Lombardi" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Lorenzo Lombardi <a href="https://it.linkedin.com/in/lorenzo-lombardi-engineer" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Lorenzo Lombardi"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">BSc 2014 · Roma Tre University</p>
@@ -381,7 +381,7 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <img class="alumni-avatar" src="https://images.sw.cdn.siemens.com/siemens-disw-assets/public/MSGXpteDDaTr9GMNmAAmM/en-US/Headshot_Shahroz%20Khan.jpg?auto=format%2Ccompress" alt="Shahroz Khan" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;SK&lt;/div&gt;'">
+    <img class="alumni-avatar" src="../assets/people/shahroz-khan.jpg" alt="Shahroz Khan" width="56" height="56" loading="lazy">
     <div class="alumni-info">
       <h4>Shahroz Khan <a href="https://uk.linkedin.com/in/shahrozkhan2020" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Shahroz Khan"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Shahroz+Khan+Strathclyde&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Find author on Google Scholar" aria-label="Search Google Scholar for Shahroz Khan"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">Visiting PhD Student · University of Strathclyde, UK</p>
