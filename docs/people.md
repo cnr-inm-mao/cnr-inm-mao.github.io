@@ -258,7 +258,7 @@ Former students and visiting members hosted or mentored within the group's resea
       <img class="portrait-image" src="../assets/people/isabella-vulpio.jpg" alt="Isabella Vulpio" width="56" height="56" loading="lazy">
     </div>
     <div class="alumni-info">
-      <h4>Isabella Vulpio</h4>
+      <h4>Isabella Vulpio <a href="https://www.linkedin.com/in/isabella-vulpio-bb1153225/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Isabella Vulpio"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">PhD 2022–2025; MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">Software Engineer, Leonardo</p>
     </div>
