@@ -127,7 +127,7 @@ news:
 release_sources:
   - repo: "cnr-inm-mao/pme-toolkit"
     name: "PME-toolkit"
-    image: "/assets/logos/logo-pmetk.png"
+    image: "/assets/logos/logo-pmetk-stacked.png"
     summary: "A new version of the open-source framework for parametric model embedding and design-space dimensionality reduction."
     releases:
       - tag: "v1.0"
@@ -144,7 +144,7 @@ release_sources:
         summary: "Introduces the snapshot-based formulation for parametric model embedding."
   - repo: "cnr-inm-mao/hullprod"
     name: "HullProd"
-    image: "https://raw.githubusercontent.com/cnr-inm-mao/hullprod/main/assets/logos/hullprod-logo-horizontal.png"
+    image: "/assets/logos/logo-hullprod-stacked.png"
     summary: "A new version of the open-source tool for geometry-based hull-form producibility screening."
     releases:
       - tag: "v1.0.0"
