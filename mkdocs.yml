@@ -68,7 +68,7 @@ hooks:
 
 extra_css:
   - assets/css/extra.css
-  - assets/css/news-dates.css
+  - assets/css/news-layout.css
 
 extra_javascript:
   - assets/js/publications.js

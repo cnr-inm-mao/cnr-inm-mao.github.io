@@ -9,9 +9,9 @@
   padding: 0;
   line-height: 1.55;
 }
-.md-typeset .news-entry {
+.md-typeset .news-line {
   display: inline-grid;
-  grid-template-columns: max-content max-content minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   column-gap: 0.3em;
   width: 100%;
   vertical-align: top;
@@ -25,8 +25,8 @@
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.md-typeset .news-separator {
-  text-align: center;
+.md-typeset .news-prefix {
+  white-space: nowrap;
 }
 .md-typeset .news-text {
   min-width: 0;

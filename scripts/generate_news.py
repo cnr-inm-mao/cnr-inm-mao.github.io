@@ -103,8 +103,9 @@ def news_item(item, prefix):
         parts.append(f"{status}: {display_date(deadline)}")
     if item.get("extra_url"):
         parts.append(f'<a href="{href(item["extra_url"], prefix)}">{text(item["extra_label"])}</a>')
-    return (f'<li><span class="news-entry"><strong class="news-date">{date_label}</strong>'
-            '<span class="news-separator" aria-hidden="true">—</span>'
+    return (f'<li><span class="news-line"><span class="news-prefix">'
+            f'<strong class="news-date">{date_label}</strong> '
+            '<span aria-hidden="true">—</span></span>'
             '<span class="news-text">' + ' · '.join(parts) + '</span></span></li>')
 
 
