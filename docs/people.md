@@ -158,28 +158,6 @@
 
 ---
 
-## Visiting Students
-
-<div class="people-grid">
-
-  <div class="person-card">
-    <div class="person-photo person-initials" aria-hidden="true">JL</div>
-    <h3>Joohyun Lee</h3>
-    <p class="person-role">Visiting MSc Student<br>Seoul National University, Republic of Korea</p>
-    <p class="person-visit">Sep 2026 – Feb 2027</p>
-    <p class="person-visit">Host supervisor: Matteo Diez</p>
-    <p class="person-visit">MSc thesis: producibility assessment in early-stage ship design</p>
-    <div class="person-links">
-      <a class="icon-badge linkedin" href="https://www.linkedin.com/in/joohyun-lee-573519325/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-        <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
-      </a>
-    </div>
-  </div>
-
-</div>
-
----
-
 ## Students
 
 ### PhD Fellows
@@ -197,6 +175,25 @@
       </a>
       <a class="icon-badge email" href="mailto:sofiasammarco@cnr.it" title="Email">
         <img src="../assets/icons/mail.svg" alt="Email">
+      </a>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## Visiting Members
+
+<div class="people-grid">
+
+  <div class="person-card">
+    <div class="person-photo person-initials" aria-hidden="true">JL</div>
+    <h3>Joohyun Lee</h3>
+    <p class="person-role">Visiting MSc Student<br>Seoul National University, Republic of Korea<br>Sep 2026 – Feb 2027</p>
+    <div class="person-links">
+      <a class="icon-badge linkedin" href="https://www.linkedin.com/in/joohyun-lee-573519325/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <img src="../assets/icons/linkedin.svg" alt="LinkedIn">
       </a>
     </div>
   </div>
@@ -240,7 +237,7 @@ Former members of the MAO Research Group who maintain active scientific collabor
 
 ## Alumni
 
-Former doctoral and thesis students mentored within the group's research activities.
+Former students and visiting members hosted or mentored within the group's research activities.
 
 ### PhD Alumni
 
@@ -376,6 +373,10 @@ Former doctoral and thesis students mentored within the group's research activit
   </div>
 
 </div>
+
+### Visiting Alumni
+
+Former visiting MSc and PhD students, postdoctoral researchers, and research staff.
 
 ---
 
