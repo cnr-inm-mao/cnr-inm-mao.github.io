@@ -381,11 +381,12 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
 <div class="alumni-grid">
 
   <div class="alumni-card">
-    <div class="alumni-avatar" aria-hidden="true">SK</div>
+    <img class="alumni-avatar" src="https://images.sw.cdn.siemens.com/siemens-disw-assets/public/MSGXpteDDaTr9GMNmAAmM/en-US/Headshot_Shahroz%20Khan.jpg?auto=format%2Ccompress" alt="Shahroz Khan" width="56" height="56" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;alumni-avatar&quot; aria-hidden=&quot;true&quot;&gt;SK&lt;/div&gt;'">
     <div class="alumni-info">
-      <h4><a href="https://www.researchgate.net/profile/Shahroz-Khan" target="_blank" rel="noopener noreferrer">Shahroz Khan</a></h4>
+      <h4>Shahroz Khan <a href="https://uk.linkedin.com/in/shahrozkhan2020" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Shahroz Khan"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Shahroz+Khan+Strathclyde&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Find author on Google Scholar" aria-label="Search Google Scholar for Shahroz Khan"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">Visiting PhD Student · University of Strathclyde, UK</p>
       <p class="alumni-degree">Jan – Apr 2020</p>
+      <p class="alumni-position">CEO, Compute Maritime</p>
     </div>
   </div>
 
