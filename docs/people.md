@@ -315,7 +315,7 @@ Former students and visiting members hosted or mentored within the group's resea
   <div class="alumni-card">
     <img class="alumni-avatar" src="https://stern.lab.uiowa.edu/sites/stern.lab.uiowa.edu/files/styles/square__768_x_768/public/2022-09/Christian-Milano.jpg?h=4a53d73d&amp;itok=I1h8sV__" alt="Christian Milano" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">
     <div class="alumni-info">
-      <h4>Christian Milano <a href="https://www.linkedin.com/in/christian--milano/en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Christian Milano"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <h4>Christian Milano <a href="https://www.linkedin.com/in/christian--milano/en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Christian Milano"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?hl=en&amp;user=TFFgdcAAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Christian Milano"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">MSc 2021 · Roma Tre University</p>
       <p class="alumni-position">Postdoctoral Research Scholar, IIHR – University of Iowa</p>
     </div>
@@ -383,7 +383,7 @@ Former visiting MSc and PhD students, postdoctoral researchers, and research sta
   <div class="alumni-card">
     <img class="alumni-avatar" src="../assets/people/shahroz-khan.jpg" alt="Shahroz Khan" width="56" height="56" loading="lazy">
     <div class="alumni-info">
-      <h4>Shahroz Khan <a href="https://uk.linkedin.com/in/shahrozkhan2020" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Shahroz Khan"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Shahroz+Khan+Strathclyde&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Find author on Google Scholar" aria-label="Search Google Scholar for Shahroz Khan"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <h4>Shahroz Khan <a href="https://uk.linkedin.com/in/shahrozkhan2020" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Shahroz Khan"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?hl=en&amp;user=HRC0hPIAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Shahroz Khan"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
       <p class="alumni-degree">Visiting PhD Student · University of Strathclyde, UK</p>
       <p class="alumni-degree">Jan – Apr 2020</p>
       <p class="alumni-position">CEO, Compute Maritime</p>
