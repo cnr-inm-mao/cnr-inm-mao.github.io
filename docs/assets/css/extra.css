@@ -573,7 +573,7 @@
 }
 .md-typeset .news-entry {
   display: inline-grid;
-  grid-template-columns: 7em 0.85em minmax(0, 1fr);
+  grid-template-columns: 7.2em 0.85em minmax(0, 1fr);
   column-gap: 0.25em;
   width: 100%;
   vertical-align: top;
@@ -583,6 +583,13 @@
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+.md-typeset .news-date-parts {
+  display: inline-grid;
+  grid-template-columns: 1.3em 2.3em 2.65em;
+  column-gap: 0.2em;
+  align-items: baseline;
+  text-align: left;
 }
 .md-typeset .news-separator {
   text-align: center;

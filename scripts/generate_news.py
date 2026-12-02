@@ -88,7 +88,13 @@ def news_item(item, prefix):
     text = lambda value: escape(str(value), quote=True)
     label = text(item.get("link_label", "Read more"))
     title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
-    date_label = f'<time datetime="{as_date(item["date"]).isoformat()}">{display_date(item["date"])}</time>'
+    day, month, year = display_date(item["date"]).split()
+    date_label = (
+        f'<time datetime="{as_date(item["date"]).isoformat()}" class="news-date-parts">'
+        f'<span class="news-day">{day}</span> '
+        f'<span class="news-month">{month}</span> '
+        f'<span class="news-year">{year}</span></time>'
+    )
     parts = [title]
     if item.get("event_start") and item.get("event_end"):
         start, end = as_date(item["event_start"]), as_date(item["event_end"])
