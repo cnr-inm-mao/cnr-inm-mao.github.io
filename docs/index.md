@@ -29,6 +29,8 @@ The MAO Research Group at the [Institute of Marine Engineering (CNR-INM)](https:
 - machine learning for marine and aerospace applications
 - reproducible computational workflows and open scientific software
 
+See also the [institutional MAO research group profile at CNR-INM](https://www.inm.cnr.it/groups/mao/).
+
 ## Research Areas
 
 <div class="card-grid">
