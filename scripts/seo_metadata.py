@@ -75,6 +75,7 @@ def organization():
         },
         "sameAs": [
             "https://github.com/cnr-inm-mao",
+            "https://www.inm.cnr.it/groups/mao/",
             "https://zenodo.org/communities/cnr-inm-mao/"
         ],
     }
