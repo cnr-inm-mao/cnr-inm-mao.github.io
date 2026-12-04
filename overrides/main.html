@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.meta and page.meta.mao_schema %}
+    <script type="application/ld+json">{{ page.meta.mao_schema | tojson }}</script>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ config.site_name | e }}">
+    <meta property="og:title" content="{{ page.title | e }}{% if page.title != config.site_name %} | {{ config.site_name | e }}{% endif %}">
+    <meta property="og:description" content="{{ page.meta.description | e }}">
+    <meta property="og:url" content="{{ page.canonical_url | e }}">
+    <meta property="og:image" content="{{ config.site_url }}assets/logos/logo.png">
+    <meta property="og:image:alt" content="MAO Research Group logo">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page.title | e }} | {{ config.site_name | e }}">
+    <meta name="twitter:description" content="{{ page.meta.description | e }}">
+    <meta name="twitter:image" content="{{ config.site_url }}assets/logos/logo.png">
+  {% endif %}
+{% endblock %}

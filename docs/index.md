@@ -1,5 +1,5 @@
 <div style="text-align:left;margin-bottom:1rem">
-<img src="assets/logos/logo.png" width="260">
+<img src="assets/logos/logo.png" alt="MAO Research Group logo" width="260">
 </div>
 
 <div class="hero">
@@ -21,7 +21,7 @@
 
 ## About
 
-The MAO Research Group works on advanced computational methods for engineering design, with a focus on:
+The MAO Research Group at the [Institute of Marine Engineering (CNR-INM)](https://www.inm.cnr.it/), National Research Council of Italy, works on advanced computational methods for engineering design, with a focus on:
 
 - simulation-based design optimization
 - dimensionality reduction for shape optimization
