@@ -86,8 +86,13 @@ def upcoming(item):
 def news_item(item, prefix):
     """Render one compact, linked bullet without images or forced line breaks."""
     text = lambda value: escape(str(value), quote=True)
-    label = text(item.get("link_label", "Read more"))
-    title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
+    if item.get("links"):
+        links = [f'<a href="{href(link["url"], prefix)}">{text(link["label"])}</a>'
+                 for link in item["links"]]
+        title = text(item["title"]) + " (" + ", ".join(links) + ")"
+    else:
+        label = text(item.get("link_label", "Read more"))
+        title = f'<a href="{href(item["url"], prefix)}" title="{label}">{text(item["title"])}</a>'
     news_date = str(item["date"])
     if re.fullmatch(r"\d{4}-\d{2}", news_date):
         # Align the month and year without inventing a day.
