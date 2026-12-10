@@ -95,12 +95,14 @@ def format_authors(author_field: str) -> str:
         else:
             name = a
         name = html.escape(name)
-        formatted.append(name)
+        formatted.append("…" if a == "others" else name)
     return ", ".join(formatted)
 
 
 def format_venue(entry: dict) -> str:
-    parts = [html.escape(entry.get("journal", ""))]
+    parts = [html.escape(entry.get("journal") or entry.get("booktitle") or entry.get("publisher") or "")]
+    if entry.get("series"):
+        parts.append(html.escape(entry["series"]))
     if entry.get("volume"):
         vol = html.escape(entry["volume"])
         if entry.get("number"):
@@ -110,12 +112,16 @@ def format_venue(entry: dict) -> str:
         parts.append(f"({html.escape(entry['number'])})")
     if entry.get("pages"):
         parts.append(html.escape(entry["pages"]))
+    if entry.get("address"):
+        parts.append(html.escape(entry["address"]))
     if entry.get("year"):
         parts.append(html.escape(entry["year"]))
+    if entry.get("note"):
+        parts.append(html.escape(entry["note"]))
     return ", ".join([p for p in parts if p])
 
 
-def link_html(entry: dict) -> str:
+def link_html(entry: dict, kind: str) -> str:
     links = []
 
     if entry.get("doi"):
@@ -134,14 +140,14 @@ def link_html(entry: dict) -> str:
         key = html.escape(entry["ID"])
         links.append(
         f'''<a class="pub-icon bibtex"
-               href="../../assets/data/publications.bib#key-{key}"
+               href="../../assets/data/{CATEGORY_MAP[kind].name}#key-{key}"
                title="BibTeX">
                <img src="../../assets/icons/bibtex.svg" alt="BibTeX" width="16" height="16">
             </a>'''
             )
     return "".join(links)
 
-def render_entry(entry: dict) -> str:
+def render_entry(entry: dict, kind: str) -> str:
     title = html.escape(entry.get("title", "Untitled"))
     authors = format_authors(entry.get("author", ""))
     venue = format_venue(entry)
@@ -154,7 +160,7 @@ def render_entry(entry: dict) -> str:
   <div class="pub-authors">{authors}</div>
   <div class="pub-venue"><i>{venue}</i></div>
   <div class="pub-meta">{tags_html}</div>
-  <div class="pub-links">{link_html(entry)}</div>
+  <div class="pub-links">{link_html(entry, kind)}</div>
 </article>'''
 
 
@@ -185,7 +191,7 @@ def render_page(kind: str, entries: list[dict]) -> str:
         )
 
     for year in sorted(by_year.keys(), reverse=True):
-        items = "\n".join(render_entry(e) for e in by_year[year])
+        items = "\n".join(render_entry(e, kind) for e in by_year[year])
         sections.append(f"## {year}\n\n<div class=\"pub-list\">\n{items}\n</div>")
 
     return f"# {title}\n\n{intro}\n\n" + "\n\n".join(sections) + "\n"
