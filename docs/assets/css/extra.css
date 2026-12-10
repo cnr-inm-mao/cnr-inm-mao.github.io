@@ -581,17 +581,23 @@
 
 /* Uniform project and software logos, not applied to the MAO brand or figures. */
 :root {
-  --mao-resource-logo-size: 32px;
+  --mao-resource-logo-size: 180px;
+  --mao-list-logo-size: 64px;
 }
 .md-typeset img.resource-logo {
+  display: inline-block;
   width: var(--mao-resource-logo-size);
-  height: var(--mao-resource-logo-size);
-  max-width: var(--mao-resource-logo-size);
+  height: auto;
+  max-width: 100%;
   object-fit: contain;
   vertical-align: middle;
 }
+.md-typeset .project-logo img.resource-logo {
+  width: var(--mao-list-logo-size);
+  height: auto;
+}
 .project-logo {
-  flex: 0 0 var(--mao-resource-logo-size);
+  flex: 0 0 var(--mao-list-logo-size);
 }
 
 /* Initials placeholder for current members without an approved portrait. */
