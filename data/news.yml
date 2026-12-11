@@ -3,6 +3,12 @@
 # For upcoming events, add event_start and event_end.
 # JSON-style quoted strings and lists are valid YAML.
 news:
+  - date: "2026-12-11"
+    category: "People"
+    title: "Matteo Diez named Editor-in-Chief of the Journal of Ship Research"
+    summary: "Matteo Diez, Research Director at CNR-INM, is listed as Editor-in-Chief and Chair of the Journal of Ship Research, published by the Society of Naval Architects and Marine Engineers (SNAME)."
+    url: "https://onepetro.org/jsr/pages/editorial-board"
+    link_label: "Official editorial board"
   - date: "2026-11-30"
     category: "Events"
     title: "MARINE 2027 — Call for contributions"
