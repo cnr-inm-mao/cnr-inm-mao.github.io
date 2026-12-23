@@ -418,6 +418,10 @@
   background: #eef6ff;
 }
 
+.pub-icon.pdf:hover {
+  background: #fdeeee;
+}
+
 .md-copyright {
   display: flex;
   align-items: center;

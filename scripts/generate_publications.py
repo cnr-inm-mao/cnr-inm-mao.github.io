@@ -17,6 +17,8 @@ DOCS = ROOT / "docs"
 PUBDIR = DOCS / "publications"
 ASSET_DATA = DOCS / "assets" / "data"
 ASSET_DATA.mkdir(parents=True, exist_ok=True)
+ASSET_BIB = DOCS / "assets" / "bib"
+ASSET_BIB.mkdir(parents=True, exist_ok=True)
 
 CATEGORY_MAP = {
     "journal": DATA / "publications.bib",
@@ -140,11 +142,26 @@ def link_html(entry: dict, kind: str) -> str:
         key = html.escape(entry["ID"])
         links.append(
         f'''<a class="pub-icon bibtex"
-               href="../../assets/data/{CATEGORY_MAP[kind].name}#key-{key}"
+               href="../../assets/bib/{key}.bib"
+               download
                title="BibTeX">
                <img src="../../assets/icons/bibtex.svg" alt="BibTeX" width="16" height="16">
             </a>'''
             )
+    if entry.get("pdf"):
+        filename = entry["pdf"]
+        if not (DOCS / "assets" / "pdf" / filename).is_file():
+            raise SystemExit(f"{entry.get('ID')}: docs/assets/pdf/{filename} not found")
+        links.append(
+        f'''<a class="pub-icon pdf"
+               href="../../assets/pdf/{html.escape(filename)}"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="PDF">
+               <img src="../../assets/icons/file-type-pdf.svg" alt="PDF" width="16" height="16">
+            </a>'''
+            )
+
     return "".join(links)
 
 def render_entry(entry: dict, kind: str) -> str:
@@ -228,27 +245,47 @@ The lists are generated automatically from BibTeX sources and sorted by year.
 '''
 
 
-def write_bib_index(path: Path):
+def split_bib(path: Path) -> dict[str, str]:
+    """Return the BibTeX source of each entry, without the site-only pdf field."""
     if not path.exists():
-        return
-    lines = []
-    for line in path.read_text(encoding='utf-8').splitlines():
-        m = re.match(r'@\w+\{([^,]+),', line)
-        if m:
-            lines.append(f'<a id="key-{m.group(1)}"></a>')
-        lines.append(html.escape(line))
-    out = ASSET_DATA / path.name
-    out.write_text("\n".join(lines), encoding='utf-8')
+        return {}
+    records = {}
+    for block in re.split(r"(?m)^(?=@)", path.read_text(encoding="utf-8")):
+        m = re.match(r"@\w+\s*\{\s*([^,\s]+)\s*,", block)
+        if not m:
+            continue
+        key = m.group(1)
+        if key in records:
+            raise SystemExit(f"{path.name}: duplicate BibTeX key {key}")
+        block = re.sub(r"(?m)^\s*pdf\s*=\s*\{[^}]*\},?[ \t]*\n", "", block)
+        records[key] = block.strip() + "\n"
+    return records
+
+
+def write_bib_files() -> None:
+    for old in ASSET_BIB.glob("*.bib"):
+        old.unlink()
+    seen = set()
+    for path in CATEGORY_MAP.values():
+        for key, record in split_bib(path).items():
+            if key.lower() in seen:
+                raise SystemExit(f"{path.name}: BibTeX key {key} already used in another file")
+            seen.add(key.lower())
+            (ASSET_BIB / f"{key}.bib").write_text(record, encoding="utf-8")
+        if path.exists():
+            (ASSET_DATA / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
 
 
 def main() -> None:
+    write_bib_files()
     stats = {}
     for kind, path in CATEGORY_MAP.items():
         entries = read_bib(path)
+        skipped = set(split_bib(path)) - {e["ID"] for e in entries}
+        if skipped:
+            raise SystemExit(f"{path.name}: invalid BibTeX in {', '.join(sorted(skipped))}")
         stats[kind] = len(entries)
         (PUBDIR / f"{kind}.md").write_text(render_page(kind, entries), encoding="utf-8")
-        if path.exists():
-            write_bib_index(path)
     (PUBDIR / "index.md").write_text(render_index(stats), encoding="utf-8")
     payload = {kind: [e for e in sort_entries(read_bib(path))] for kind, path in CATEGORY_MAP.items()}
     (ASSET_DATA / 'publications.json').write_text(json.dumps(payload, indent=2), encoding='utf-8')
