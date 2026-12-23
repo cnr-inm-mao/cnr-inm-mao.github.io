@@ -408,9 +408,33 @@ Former students and visiting members hosted or mentored within the group's resea
 
 ### Visiting Alumni
 
-Former visiting MSc and PhD students, postdoctoral researchers, and research staff.
+Former visiting MSc and PhD students, postdoctoral researchers, research staff, and senior scientists.
 
 <div class="alumni-grid">
+
+  <div class="alumni-card">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/melike-nikbay.jpg" alt="Melike Nikbay" width="56" height="56" loading="lazy">
+    </div>
+    <div class="alumni-info">
+      <h4>Melike Nikbay <a href="https://www.linkedin.com/in/melike-nikbay-3398714/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Melike Nikbay"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?user=2fQxP2oAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Melike Nikbay"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <p class="alumni-degree">Visiting Professor · Istanbul Technical University, Türkiye</p>
+      <p class="alumni-degree">Dec 2023 · CNR Short-Term Mobility Program</p>
+      <p class="alumni-position">Professor and Founding Director of AeroMDO Lab, Istanbul Technical University</p>
+    </div>
+  </div>
+
+  <div class="alumni-card">
+    <div class="alumni-avatar portrait-frame">
+      <img class="portrait-image" src="../assets/people/philip-beran.jpg" alt="Philip S. Beran" width="56" height="56" loading="lazy">
+    </div>
+    <div class="alumni-info">
+      <h4>Philip S. Beran <a href="https://www.linkedin.com/in/philip-beran-98491958/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile of Philip S. Beran"><img src="../assets/icons/linkedin.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a> <a href="https://scholar.google.com/citations?user=z0EtDaAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar profile of Philip S. Beran"><img src="../assets/icons/googlescholar.svg" alt="" width="15" height="15" style="vertical-align: middle; margin-left: 0.2rem;"></a></h4>
+      <p class="alumni-degree">Visiting Scientist · U.S. Air Force Research Laboratory, USA</p>
+      <p class="alumni-degree">Sep 2021</p>
+      <p class="alumni-position">Retired from the U.S. Air Force Research Laboratory</p>
+    </div>
+  </div>
 
   <div class="alumni-card">
     <div class="alumni-avatar portrait-frame">
