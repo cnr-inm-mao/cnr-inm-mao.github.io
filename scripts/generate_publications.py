@@ -167,6 +167,9 @@ def link_html(entry: dict, kind: str) -> str:
 def render_entry(entry: dict, kind: str) -> str:
     title = html.escape(entry.get("title", "Untitled"))
     authors = format_authors(entry.get("author", ""))
+    if not authors and entry.get("editor"):
+        label = "Eds." if " and " in entry["editor"] else "Ed."
+        authors = f'{format_authors(entry["editor"])} ({label})'
     venue = format_venue(entry)
     filters = infer_filters(entry)
     keywords = sorted(set(filters + split_keywords(entry)))
