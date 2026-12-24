@@ -53,7 +53,7 @@ These datasets are suitable for:
 **Available datasets**
 
 - Ship motion time-series dataset (CK14-e ASV)  
-- Additional time-series dataset ([Zenodo record 24159982](https://zenodo.org/records/24159982))  
+- R/V Gaia Blu Navigation Data during Gaia Twin campaign - Phase II, October/November 2025 ([Zenodo record 24159982](https://zenodo.org/records/24159982))  
 - Additional time-series dataset ([Zenodo record 24157020](https://zenodo.org/records/24157020))  
 
 👉 [Explore time-series datasets](ts.md)

@@ -33,10 +33,6 @@ to the contact listed on the Contact page.
 
 ## Open Calls
 
-Use this page to publish:
+Open calls for thesis projects, internships, postdoctoral positions, and research visits will be announced on this page.
 
-- thesis topics
-- internship opportunities
-- postdoctoral openings
-- visiting opportunities
-- collaboration calls
+Expressions of interest are welcome at any time: please contact the core staff via the [People](people.md) page.
